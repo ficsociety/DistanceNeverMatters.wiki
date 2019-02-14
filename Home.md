@@ -18,6 +18,8 @@ Con DNM podrás:
     * _Tirar dados sin RA:_ Eliges tus dados en la pantalla, pulsas "Tirar" y listo. Rápido y sencillo.
     * _Tirar dados con RA:_ Eliges tus dados, aparecen en tu pantalla mediante RA y los lanzas con el dedo o agitando el móvil. Para los que echen de menos ver dados rodando por el tablero. 
 
+Además, contamos con nuestro propio [almacén de ideas](https://github.com/ficsociety/DistanceNeverMatters/wiki/Extensiones), donde guardamos las funcionalidades que podríamos añadir en un futuro.
+
 ## Equipo de desarrollo
 DNM es una app desarrollada por el grupo FicSociety, formado por alumnos del Máster Universitario en Ingeniería Informática de la Universidad de A Coruña. Cada uno de nosotros se encarga de cumplir con un rol específico:
 * **Eva Suárez García:** CEO. Además, colabora con el CTO en el desarrollo con Unity+Vuforia para RA.
