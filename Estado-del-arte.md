@@ -61,7 +61,7 @@ Aquí incluimos apps que aportan distintas facilidades a los juegos de rol, pero
 
 [[image/gamemaster5edition.png]]
 
-## D&D Session Assistant
+### D&D Session Assistant
 * Asistente simple para sesiones de Dungeons and Dragons. Para jugadores y Game Masters.
 * Como Game Master es el posible uso de Initiative Tracker o Skill Challenge Manager para hacer la sesión más dinámica gracias a la interfaz de usuario intuitiva que rastreará toda la información que se necesita.
 * Como  jugador se puede rastrear la información vital de sus personajes, como puntos de vida, hechizos etc. Se pueden guardar los datos importantes del personaje usando hojas de personajes. También se pueden guardar notas, imágenes y archivos PDF útiles. Se proporciona un fácil acceso a ellos en cualquier momento. 
