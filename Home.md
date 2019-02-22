@@ -18,7 +18,6 @@ Con DNM podrás:
     * _Tirar dados sin RA:_ Eliges tus dados en la pantalla, pulsas "Tirar" y listo. Rápido y sencillo.
     * _Tirar dados con RA:_ Eliges tus dados, aparecen en tu pantalla mediante RA y los lanzas con el dedo o agitando el móvil. Para los que echen de menos ver dados rodando por el tablero. 
 * **Registrarte como usuario:** Si creas una cuenta de usuario en la aplicación, contarás con algunas funcionalidades adicionales.
-    * _Lista de amigos:_ Porque es más rápido seleccionar a tus amigos para invitarlos a la partida que tener que pasarles un código por algún otro medio.
     * _Suspender una partida en curso:_ Todos sabemos que preparar y configurar una partida es tedioso, así que te damos la posibilidad de guardar el estado de la sesión para reanudarlo con comodidad más adelante.
 
 Además, contamos con nuestro propio [almacén de ideas](https://github.com/ficsociety/DistanceNeverMatters/wiki/Extensiones), donde guardamos las funcionalidades que podríamos añadir en un futuro.
