@@ -22,6 +22,11 @@ El botón de inicio permite unirse a la partida si el usuario es un jugador o ac
   <img src="image/mockups/principal-add.png">
 </p>
 
+### Mockup en Android
+<p align="center">
+  <img src="image/mockups/principal-android.png">
+</p>
+
 ### Detalles de una partida
 Al pulsar en una partida de la lista sin ser en el botón de inicio, puede accederse a los detalles de dicha partida, incluyendo los participantes y si estos están activos en la partida. Además, desde esta pantalla puede invitarse a más gente (si el usuario tiene permisos para ello) o eliminar la partida. Esta última opción hace que el usuario abandone la partida si es un jugador o que se elimine por completo si es el master.
 
