@@ -1,0 +1,47 @@
+# Mockups
+En esta página pondremos los mockups que elaborados como parte del diseño previo a la implementación de la app.
+
+## Log in
+
+## Sign up
+
+## Pantalla principal
+En la pantalla principal podemos ver la lista de partidas a las que el usuario está unido. Pueden filtrarse según el rol que cumpla el usuario (master/jugador) usando las pestañas de la parte superior. Además, el círculo a la izquierda de cada partida indica el estado de la misma:
+
+* **Verde:** Activa y abierta (la partida está en curso y pueden unirse más jugadores).
+* **Amarillo:** Activa y cerrada (la partida está en curso no pueden unirse más jugadores).
+* **Rojo:** Suspendida.
+
+<p align="center">
+  <img src="image/mockups/principal.png">
+</p>
+
+El botón de inicio permite unirse a la partida si el usuario es un jugador o activarla si es el master. El botón **+** permite añadir una nueva partida a la lista, ya sea creándola o uniéndose a una existente, como puede verse en la siguiente imagen:
+
+<p align="center">
+  <img src="image/mockups/principal-add.png">
+</p>
+
+### Detalles de una partida
+Al pulsar en una partida de la lista sin ser en el botón de inicio, puede accederse a los detalles de dicha partida, incluyendo los participantes y si estos están activos en la partida. Además, desde esta pantalla puede invitarse a más gente (si el usuario tiene permisos para ello) o eliminar la partida. Esta última opción hace que el usuario abandone la partida si es un jugador o que se elimine por completo si es el master.
+
+<p align="center">
+  <img src="image/mockups/detalles-partida.png">
+</p>
+
+
+Además, el menú de la barra de app permite editar la información si el usuario es el master de la partida:
+
+<p align="center">
+  <img src="image/mockups/editar-detalles-partida.png">
+</p>
+
+## Crear partida
+
+## Unirse a partida
+
+## Otras pantallas
+
+### Dados
+
+### Mapa
