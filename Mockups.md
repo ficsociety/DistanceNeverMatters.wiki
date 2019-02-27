@@ -5,7 +5,7 @@ En esta página pondremos los mockups que elaborados como parte del diseño prev
 En la pantalla de inicio de sesión damos la opcion de iniciar sesion con un usuario registrado en el sistema o con los usuarios de Google, Facebook o Twitter.
 
 <p align="center">
-  <img src="image/mockups/login.PNG">
+  <img src="image/mockups/login.PNG" height="60" width="42">
 </p>
 
 <p align="center">
