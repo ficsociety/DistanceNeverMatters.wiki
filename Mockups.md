@@ -58,19 +58,19 @@ En esta pantalla podemos crear una nueva partida, para ello realizaremos las sig
 * Gestionaremos las relaciones **marcador - modelo**, con el bóton de "+" añadiremos una nueva.
 
 <p align="center">
-  <img src="image/mockups/crear-partida.png">
+  <img src="image/mockups/crear-partida.PNG">
 </p>
 
 Para añadir una relación entre un marcador y un modelo tenemos que realizarlo en la siguiente pantalla (los marcadores y modelos ya utilizados no se mostrarán):
 
 <p align="center">
-  <img src="image/mockups/marcadores-modelos.png">
+  <img src="image/mockups/marcadores-modelos.PNG">
 </p>
 
 Después de crearse la partida correctamente nos mostrará el código para compartir:
 
 <p align="center">
-  <img src="image/mockups/codigo.png">
+  <img src="image/mockups/codigo.PNG">
 </p>
 
 ### Mockup en Android
