@@ -9,7 +9,7 @@ En la pantalla de inicio de sesión damos la opcion de iniciar sesion con un usu
 </p>
 
 <p align="center">
-  <img src="image/mockups/login-android.png">
+  <img src="image/mockups/login-android.png" height="600" width="300">
 </p>
 
 ## Sign up
