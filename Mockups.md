@@ -5,11 +5,11 @@ En esta página pondremos los mockups que elaborados como parte del diseño prev
 En la pantalla de inicio de sesión damos la opcion de iniciar sesion con un usuario registrado en el sistema o con los usuarios de Google, Facebook o Twitter.
 
 <p align="center">
-  <img src="image/mockups/login.png">
+  <img src="image/mockups/login.PNG">
 </p>
 
 <p align="center">
-  <img src="image/mockups/login-androida.png">
+  <img src="image/mockups/login-android.png">
 </p>
 
 ## Sign up
