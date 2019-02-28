@@ -13,6 +13,11 @@ En la pantalla de inicio de sesión damos la opcion de iniciar sesion con un usu
 </p>
 
 ## Sign up
+En la pantalla de Sign up podremos crearnos una nueva cuenta en la aplicación. Para ello, será necesario indicar un nombre de usuario, correo electrónico y contraseña.
+
+<p align="center">
+  <img src="image/mockups/sign-up.png" height="600" width="300">
+</p>
 
 ## Pantalla principal
 En la pantalla principal podemos ver la lista de partidas a las que el usuario está unido. Pueden filtrarse según el rol que cumpla el usuario (master/jugador) usando las pestañas de la parte superior. Además, el círculo a la izquierda de cada partida indica el estado de la misma:
@@ -84,5 +89,22 @@ Después de crearse la partida correctamente nos mostrará el código para compa
 ## Otras pantallas
 
 ### Dados
+En esta pantalla se mostrarán los dados diferentes dados disponibles en la aplicación. Dichos dados serán seleccionables y, mediante la entrada numérica situada justo debajo, podremos indicar cuántos dados de dicho tipo se van a emplear. También se podrán observar el conjunto de dados que se van a emplear en la caja de texto que aparece en pantalla. 
+
+En la parte inferior de la pantalla tendremos en el botón para realizar la tirada de dados y se nos mostrará por pantalla el resultado obtenido. Mediante el uso del botón "ver desglose" se nos abrirá un pop-up con los resultados descompuestos de la tirada.
+
+<p align="center">
+  <img src="image/mockups/tirada-dados.png" height="600" width="300">
+</p>
+
+<p align="center">
+  <img src="image/mockups/tirada-dados-popup.png" height="600" width="300">
+</p>
+
+#### Mockup en Android
+<p align="center">
+  <img src="image/mockups/tirada-dados-android.png" height="600" width="300">
+</p>
+
 
 ### Mapa
