@@ -124,3 +124,9 @@ En esta pantalla el master de la partida puede seleccionar las partes del mapa q
 <p align="center">
   <img src="image/mockups/mapa.PNG" width="375">
 </p>
+
+### Compartir partida
+Esta pantalla se generará una tenemos el código de la partida y pulsamos el botón de compartir. Se desplegarán diferentes opciones mediante las cuales podremos enviar el código a través de redes sociales, aplicaciones de mensajería o copiarlo al portapapeles entre otras. 
+<p align="center">
+  <img src="image/mockups/Compartir.PNG" width="375">
+</p>
