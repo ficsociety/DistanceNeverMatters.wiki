@@ -56,6 +56,12 @@ Además, el menú de la barra de app permite editar la información si el usuari
   <img src="image/mockups/editar-detalles-partida.png" width="375">
 </p>
 
+
+### Mockup en Android
+<p align="center">
+  <img src="image/mockups/DetallesAndroid.png" width="375">
+</p>
+
 ## Crear partida
 En esta pantalla podemos crear una nueva partida, para ello realizaremos las siguientes acciones:
 
