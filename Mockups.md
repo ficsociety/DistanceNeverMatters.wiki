@@ -5,19 +5,19 @@ En esta página pondremos los mockups que elaborados como parte del diseño prev
 En la pantalla de inicio de sesión damos la opcion de iniciar sesion con un usuario registrado en el sistema o con los usuarios de Google, Facebook o Twitter.
 
 <p align="center">
-  <img src="image/mockups/login.PNG" height="600" width="300">
+  <img src="image/mockups/login.PNG" width="375">
 </p>
 
 ### Mockup en Android
 <p align="center">
-  <img src="image/mockups/login-android.png" height="600" width="300">
+  <img src="image/mockups/login-android.png" width="375">
 </p>
 
 ## Sign up
 En la pantalla de Sign up podremos crearnos una nueva cuenta en la aplicación. Para ello, será necesario indicar un nombre de usuario, correo electrónico y contraseña.
 
 <p align="center">
-  <img src="image/mockups/sign-up.png" height="600" width="300">
+  <img src="image/mockups/sign-up.png" width="375">
 </p>
 
 ## Pantalla principal
@@ -28,32 +28,32 @@ En la pantalla principal podemos ver la lista de partidas a las que el usuario e
 * **Rojo:** Suspendida.
 
 <p align="center">
-  <img src="image/mockups/principal.png">
+  <img src="image/mockups/principal.png" width="375">
 </p>
 
 El botón de inicio permite unirse a la partida si el usuario es un jugador o activarla si es el master. El botón **+** permite añadir una nueva partida a la lista, ya sea creándola o uniéndose a una existente, como puede verse en la siguiente imagen:
 
 <p align="center">
-  <img src="image/mockups/principal-add.png">
+  <img src="image/mockups/principal-add.png" width="375">
 </p>
 
 ### Mockup en Android
 <p align="center">
-  <img src="image/mockups/principal-android.png">
+  <img src="image/mockups/principal-android.png" width="375">
 </p>
 
 ### Detalles de una partida
 Al pulsar en una partida de la lista sin ser en el botón de inicio, puede accederse a los detalles de dicha partida, incluyendo los participantes y si estos están activos en la partida. Además, desde esta pantalla puede invitarse a más gente (si el usuario tiene permisos para ello) o eliminar la partida. Esta última opción hace que el usuario abandone la partida si es un jugador o que se elimine por completo si es el master.
 
 <p align="center">
-  <img src="image/mockups/detalles-partida.png">
+  <img src="image/mockups/detalles-partida.png" width="375">
 </p>
 
 
 Además, el menú de la barra de app permite editar la información si el usuario es el master de la partida:
 
 <p align="center">
-  <img src="image/mockups/editar-detalles-partida.png">
+  <img src="image/mockups/editar-detalles-partida.png" width="375">
 </p>
 
 ## Crear partida
@@ -64,24 +64,24 @@ En esta pantalla podemos crear una nueva partida, para ello realizaremos las sig
 * Gestionaremos las relaciones **marcador - modelo**, con el bóton de "+" añadiremos una nueva.
 
 <p align="center">
-  <img src="image/mockups/crear-partida.PNG" height="600" width="300">
+  <img src="image/mockups/crear-partida.PNG" width="375">
 </p>
 
 Para añadir una relación entre un marcador y un modelo tenemos que realizarlo en la siguiente pantalla (los marcadores y modelos ya utilizados no se mostrarán):
 
 <p align="center">
-  <img src="image/mockups/marcadores-modelos.PNG" height="600" width="300">
+  <img src="image/mockups/marcadores-modelos.PNG" width="375">
 </p>
 
 Después de crearse la partida correctamente nos mostrará el código para compartir:
 
 <p align="center">
-  <img src="image/mockups/codigo.PNG" height="600" width="300">
+  <img src="image/mockups/codigo.PNG" width="375">
 </p>
 
 ### Mockup en Android
 <p align="center">
-  <img src="image/mockups/crear-partida-android.jpg" height="600" width="300">
+  <img src="image/mockups/crear-partida-android.jpg" width="375">
 </p>
 
 
@@ -95,21 +95,21 @@ En esta pantalla se mostrarán los dados diferentes dados disponibles en la apli
 En la parte inferior de la pantalla tendremos en el botón para realizar la tirada de dados y se nos mostrará por pantalla el resultado obtenido. Mediante el uso del botón "ver desglose" se nos abrirá un pop-up con los resultados descompuestos de la tirada.
 
 <p align="center">
-  <img src="image/mockups/tirada-dados.png" height="600" width="300">
+  <img src="image/mockups/tirada-dados.png" width="375">
 </p>
 
 <p align="center">
-  <img src="image/mockups/tirada-dados-popup.png" height="600" width="300">
+  <img src="image/mockups/tirada-dados-popup.png" width="375">
 </p>
 
 #### Mockup en Android
 <p align="center">
-  <img src="image/mockups/tirada-dados-android.png" height="600" width="300">
+  <img src="image/mockups/tirada-dados-android.png" width="375">
 </p>
 
 
 ### Mapa
 En esta pantalla el master de la partida puede seleccionar las partes del mapa que son visibles para el resto de jugadores.
 <p align="center">
-  <img src="image/mockups/mapa.PNG" height="600" width="300">
+  <img src="image/mockups/mapa.PNG" width="375">
 </p>
