@@ -92,6 +92,11 @@ Después de crearse la partida correctamente nos mostrará el código para compa
 
 
 ## Unirse a partida
+En esta pantalla un jugador podrá insertar el código de un partida para unirse a ella. 
+### Mockup en Android
+<p align="center">
+  <img src="image/mockups/Unirse.PNG" width="375">
+</p>
 
 ## Otras pantallas
 
