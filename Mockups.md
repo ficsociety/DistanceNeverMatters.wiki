@@ -108,3 +108,7 @@ En la parte inferior de la pantalla tendremos en el botón para realizar la tira
 
 
 ### Mapa
+En esta pantalla el master de la partida puede seleccionar las partes del mapa que son visibles para el resto de jugadores.
+<p align="center">
+  <img src="image/mockups/mapa.PNG" height="600" width="300">
+</p>
