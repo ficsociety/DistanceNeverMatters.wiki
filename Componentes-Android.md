@@ -15,8 +15,8 @@ En este diagrama puede verse cómo se puede navegar de una actividad a otra. Las
   * _onCreate:_ restaurar estado de la interfaz si el usuario había introducido algún dato.
   * _onStop:_ guardar estado de la interfaz si el usuario había introducido algún dato.
 * **Sign up:**
-  * _onCreate:_ obtener la instancia creada de Firebase para realizar el registro de usuarios. Restablecer el estado de la interfaz.
-  * _onStop:_ guardar estado de la interfaz.
+  * _onCreate:_ restaurar estado de la interfaz si el usuario había introducido algún dato.
+  * _onStop:_ guardar estado de la interfaz si el usuario había introducido algún dato.
 * **Pantalla principal:**
   * _onCreate:_ lanzar servicio de conexión con el backend, recuperar los datos de las partida del usuario y rellenar la lista de la vista con estos datos.
   * _onResume:_ activar proceso de sincronización con el backend para mantener actualizado el estado de las partidas.
