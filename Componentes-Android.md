@@ -34,16 +34,16 @@ En este diagrama puede verse cómo se puede navegar de una actividad a otra. Las
   * _onCreate:_ recuperar los marcadores y modelos del backend, mostrando únicamente los que no se han seleccionado con anterioridad.
   * _onRestart:_ filtrar los marcadores y modelos. Se espera que el usuario vaya pasando de esta actividad a la anterior para ir añadiendo los pares marcador-modelo. En vez de destruir esta actividad, la idea es pararla para no pedir los datos al backend de cada vez, sino filtrar los que ya hemos recuperado.
 * **Partida creada:**
-  * _onCreate_:_ generar o restaurar el código que compartiremos con los invitados a la partida.
+  * _onCreate:_ generar o restaurar el código que compartiremos con los invitados a la partida.
   * _onStop:_ guardar el código generado.
 * **Unirse a partida:** en esta actividad sólo se llevará a cabo la gestión de UI habitual que gestiona directamente Android.
 * **Unity AR:**
-  * _onCreate_: iniciar todos los componentes relacionados con Unity para poder cargar el mapa.
-  * _onResume_: activar sincronización con backend para mantener el estado de la partida actualizado. Inicializar uso de la cámara.
-  * _onPause_: desactivar sincronización y liberar cámara.
-  * _onStop_: guardar información de personajes (esta información sobre marcadores-modelos no va a variar durante una misma partida, por lo que puede guardarse para cuando el usuario vuelva a la pantalla).
+  * _onCreate:_ iniciar todos los componentes relacionados con Unity para poder cargar el mapa.
+  * _onResume:_ activar sincronización con backend para mantener el estado de la partida actualizado. Inicializar uso de la cámara.
+  * _onPause:_ desactivar sincronización y liberar cámara.
+  * _onStop:_ guardar información de personajes (esta información sobre marcadores-modelos no va a variar durante una misma partida, por lo que puede guardarse para cuando el usuario vuelva a la pantalla).
 * **Mapa:**
-  * _onCreate_: iniciar todos los componentes relacionados con Unity para poder cargar la edición de las partes visibles del mapa.
+  * _onCreate:_ iniciar todos los componentes relacionados con Unity para poder cargar la edición de las partes visibles del mapa.
   * _onResume:_ sincronizar con el backend para actualizar las partes que están visibles en el mapa.
   * _onPause:_ desactivar sincronización.
 * **Tirada dados:** En esta actividad se hará la gestión habitual de Android para la UI.
