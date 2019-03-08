@@ -1,0 +1,44 @@
+# Services
+Utilizaremos servicios para tareas largas que deseamos que se ejecuten en segundo plano en la aplicación:
+* **Conexión con el backend:** se lanza una vez el usuario inicia sesión y puede ser usado por cualquier pantalla que necesite enviar o recibir datos del backend.
+* **Firebase:** utilizado para gestionar el envío de notificaciones alertando a los usuarios cuando el estado de la partida a la que estén unidos cambie de estado. Para ello es necesario un servicio que extienda FirebaseMessagingService para recibir notificaciones.
+
+# Activities
+En esta sección describiremos las actividades identificadas y las tareas generales que deberán realizar en las diferentes fases de su ciclo de vida. Si alguna fase no se menciona, es porque no se hacen tareas particulares en ella.
+* **Log in:** 
+  * _onCreate:_ restaurar estado de la interfaz si el usuario había introducido algún dato.
+  * _onStop:_ guardar estado de la interfaz si el usuario había introducido algún dato.
+* **Sign up:**
+  * _onCreate:_ obtener la instancia creada de Firebase para realizar el registro de usuarios. Restablecer el estado de la interfaz.
+  * _onStop:_ guardar estado de la interfaz.
+* **Pantalla principal:**
+  * _onCreate:_ lanzar servicio de conexión con el backend, recuperar los datos de las partida del usuario y rellenar la lista de la vista con estos datos.
+  * _onResume:_ activar proceso de sincronización con el backend para mantener actualizado el estado de las partidas.
+  * _onPause:_ desactivar proceso de sincronización.
+* **Detalles de partida:**
+  * _onCreate:_ recuperar datos de la partida seleccionada y rellenar la UI con dichos datos.
+* **Editar detalles de partida:**
+  * _onCreate:_ rellenar la UI con los datos de la partida o restaurar las modificaciones que haya introducido el usuario.
+  * _onStop:_ guardar estado de la UI.
+* **Crear partida:**
+  * _onCreate:_ recuperar del backend los mapas disponibles.
+  * _onRestart:_ actualizar los datos de la partida, en particular el par marcador-modelo añadido.
+  * _onStop:_ guardar datos introducidos por el usuario.
+* **Marcadores-Modelos:**
+  * _onCreate:_ recuperar los marcadores y modelos del backend, mostrando únicamente los que no se han seleccionado con anterioridad.
+  * _onRestart:_ filtrar los marcadores y modelos. Se espera que el usuario vaya pasando de esta actividad a la anterior para ir añadiendo los pares marcador-modelo. En vez de destruir esta actividad, la idea es pararla para no pedir los datos al backend de cada vez, sino filtrar los que ya hemos recuperado.
+* **Partida creada:**
+  * _onCreate_:_ generar o restaurar el código que compartiremos con los invitados a la partida.
+  * _onStop:_ guardar el código generado.
+* **Unirse a partida:** en esta actividad sólo se llevará a cabo la gestión de UI habitual que gestiona directamente Android.
+* **Unity AR:**
+  * _onCreate_: iniciar todos los componentes relacionados con Unity para poder cargar el mapa.
+  * _onResume_: activar sincronización con backend para mantener el estado de la partida actualizado. Inicializar uso de la cámara.
+  * _onPause_: desactivar sincronización y liberar cámara.
+  * _onStop_: guardar información de personajes (esta información sobre marcadores-modelos no va a variar durante una misma partida, por lo que puede guardarse para cuando el usuario vuelva a la pantalla).
+* **Mapa:**
+  * _onCreate_: iniciar todos los componentes relacionados con Unity para poder cargar la edición de las partes visibles del mapa.
+  * _onResume:_ sincronizar con el backend para actualizar las partes que están visibles en el mapa.
+  * _onPause:_ desactivar sincronización.
+* **Tirada dados:** En esta actividad se hará la gestión habitual de Android para la UI.
+  * Otra posibilidad sería restablecer la UI a su estado original una vez el usuario sale de la actividad tras hacer su tirada. De hacer esto podría ser conveniente añadir un historial de tiradas.
