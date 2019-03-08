@@ -5,6 +5,12 @@ Utilizaremos servicios para tareas largas que deseamos que se ejecuten en segund
 
 # Activities
 En esta sección describiremos las actividades identificadas y las tareas generales que deberán realizar en las diferentes fases de su ciclo de vida. Si alguna fase no se menciona, es porque no se hacen tareas particulares en ella.
+
+## Diagrama de actividades
+En este diagrama puede verse cómo se puede navegar de una actividad a otra. Las flechas de retorno indica que existe un botón o algún otro medio específico para volver a la actividad, probablemente provocando algún cambio en la misma (por ejemplo, añadir una partida a la pantalla principal).
+[[image/diagramas/activities.png]]
+
+## Ciclo de vida de actividades
 * **Log in:** 
   * _onCreate:_ restaurar estado de la interfaz si el usuario había introducido algún dato.
   * _onStop:_ guardar estado de la interfaz si el usuario había introducido algún dato.
