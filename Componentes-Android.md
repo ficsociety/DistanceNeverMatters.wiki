@@ -12,8 +12,8 @@ En este diagrama puede verse cómo se puede navegar de una actividad a otra. Las
 
 ## Ciclo de vida de actividades
 * **Log in:** 
-  * _onCreate:_ restaurar estado de la interfaz si el usuario había introducido algún dato.
-  * _onStop:_ guardar estado de la interfaz si el usuario había introducido algún dato.
+  * _onCreate:_ inicializar una instancia de Firebase para la autenticación del usuario.
+  * _onStart:_ comprobar si el usuario ya ha iniciado sesión.
 * **Sign up:**
   * _onCreate:_ restaurar estado de la interfaz si el usuario había introducido algún dato.
   * _onStop:_ guardar estado de la interfaz si el usuario había introducido algún dato.
