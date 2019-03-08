@@ -1,7 +1,7 @@
 # Services
 Utilizaremos servicios para tareas largas que deseamos que se ejecuten en segundo plano en la aplicación:
 * **Conexión con el backend:** se lanza una vez el usuario inicia sesión y puede ser usado por cualquier pantalla que necesite enviar o recibir datos del backend.
-* **Firebase:** utilizado para gestionar el envío de notificaciones alertando a los usuarios cuando el estado de la partida a la que estén unidos cambie de estado. Para ello es necesario un servicio que extienda FirebaseMessagingService para recibir notificaciones.
+* **Firebase:** utilizado para gestionar el envío de notificaciones alertando a los usuarios cuando se cambie el estado de una partida a la que están unidos. Para ello es necesario un servicio que extienda FirebaseMessagingService para recibir notificaciones.
 
 # Activities
 En esta sección describiremos las actividades identificadas y las tareas generales que deberán realizar en las diferentes fases de su ciclo de vida. Si alguna fase no se menciona, es porque no se hacen tareas particulares en ella.
