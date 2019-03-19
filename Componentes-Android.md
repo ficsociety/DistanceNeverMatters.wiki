@@ -1,6 +1,6 @@
 # Services
 Utilizaremos servicios para tareas largas que deseamos que se ejecuten en segundo plano en la aplicación:
-* **Conexión con el backend:** se lanza una vez el usuario inicia sesión y puede ser usado por cualquier pantalla que necesite enviar o recibir datos del backend.
+* **Conexión con el backend:** se utiliza para sincronizar las partidas en ejecución entre los distintos jugadores.
 * **Firebase:** utilizado para gestionar el envío de notificaciones alertando a los usuarios cuando se cambie el estado de una partida a la que están unidos. Para ello es necesario un servicio que extienda FirebaseMessagingService para recibir notificaciones.
 
 # Activities
