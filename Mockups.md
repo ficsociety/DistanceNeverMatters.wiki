@@ -130,3 +130,27 @@ Esta pantalla se generará una tenemos el código de la partida y pulsamos el bo
 <p align="center">
   <img src="image/mockups/Compartir.PNG" width="375">
 </p>
+
+## Mockups para tablets y pantallas grandes
+Dado que la aplicación puede beneficiarse del uso de tablets o pantallas grandes, hemos realizado algunos mockups de ejemplo para este tipo de dispositivos.
+
+### Pantalla principal con detalles de una partida
+<p align="center">
+  <img src="image/mockups/tablet/main-tablet.png">
+</p>
+
+### Crear partida con pantalla de marcadores y modelos
+<p align="center">
+  <img src="image/mockups/tablet/crear-partida.png">
+</p>
+
+### Pantalla de juego y pantallas auxiliares
+Mostramos la pantalla de juego en Unity, a la que en el equipo de desarrollo nos referimos cariñosamente como "Limbo" (de ahí la representación con la imagen de la izquierda) junto con las pantallas de tirada de dados y edición de mapa. Nótese como en la barra de la app se ha dispuesto un botón para poder cambiar de los dados al mapa y viceversa.
+
+<p align="center">
+  <img src="image/mockups/tablet/limbo-dados.png">
+</p>
+
+<p align="center">
+  <img src="image/mockups/tablet/limbo-mapa.png">
+</p>
