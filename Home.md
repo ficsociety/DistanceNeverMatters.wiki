@@ -22,6 +22,9 @@ Con DNM podrás:
 
 Además, contamos con nuestro propio [almacén de ideas](https://github.com/ficsociety/DistanceNeverMatters/wiki/Extensiones), donde guardamos las funcionalidades que podríamos añadir en un futuro.
 
+### Requisitos
+DNM necesita que el dispositivo tenga una cámara para funcionar. La cámara se convierte en la ventana que permite visualizar el desarrollo del juego, por lo que es un elemento indispensable. No se guardarán vídeos ni imágenes, pero sí será necesario procesar en tiempo real la preview de la cámara para ubicar los distintos elementos de Realidad Aumentada.
+
 ## Equipo de desarrollo
 DNM es una app desarrollada por el grupo FicSociety, formado por alumnos del Máster Universitario en Ingeniería Informática de la Universidad de A Coruña. Cada uno de nosotros se encarga de cumplir con un rol específico:
 * **Eva Suárez García:** CEO. Además, colabora con el CTO en el desarrollo con Unity+Vuforia para RA.
