@@ -106,7 +106,7 @@ La función principal de nuestro backend  es la de permitir la comunicación con
 
 ### Recuperar modelos
  - **Tipo de petición:** GET
- - **URL:**https://distance-never-matters-backend.appspot.com/models
+ - **URL:** https://distance-never-matters-backend.appspot.com/models
  - **Resultado:** Lista de modelos
    * Nombre 
    * URL
