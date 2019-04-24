@@ -90,7 +90,7 @@ La función principal de nuestro backend  es la de permitir la comunicación con
 
 ### Recuperar mapas
  - **Tipo de petición:** GET
- - **URL:**https://distance-never-matters-backend.appspot.com/maps
+ - **URL:** https://distance-never-matters-backend.appspot.com/maps
  - **Resultado:** Lista de mapas
    * Nombre 
    * URL
@@ -98,7 +98,7 @@ La función principal de nuestro backend  es la de permitir la comunicación con
 
 ### Recuperar marcadores
  - **Tipo de petición:** GET
- - **URL:**https://distance-never-matters-backend.appspot.com/markers
+ - **URL:** https://distance-never-matters-backend.appspot.com/markers
  - **Resultado:** Lista de marcadores
    * Nombre 
    * URL
