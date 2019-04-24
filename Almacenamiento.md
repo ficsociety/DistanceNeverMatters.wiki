@@ -1,0 +1,18 @@
+# Almacenamiento
+
+En este apartado detallaremos las distintas formas de almacenamiento de DNM:
+
+## Caching
+En nuestra aplicación haremos caching de tres recursos: mapas, marcadores y la preview de los modelos. Para realizar esta labor, tras analizar varias alternativas para esto, hemos optado por usar la librería [Glide](https://bumptech.github.io/glide/) porque desde nuestro punto de vista es la más cómoda y eficiente. Glide comprueba varias capas de cachés antes de iniciar una nueva solicitud de una imagen, lo hace de la siguiente manera:
+
+ - Comprueban si el recurso está en la memoria y, si es así, devuelven la imagen inmediatamente. Esto suele ocurrir en dos casos:
+   * La imagen se está mostrando en otra vista en este momento.
+   * La imagen se cargó recientemente y aún no está en memoria.
+  
+ - Comprueba si la imagen está en el disco y si es así, la recupera rápidamente de forma asíncrona. Ocurre en dos casos:
+   * La imagen se ha decodificado, transformado y escrito en la caché del disco anteriormente,
+   * Los datos de los que se obtuvo esta imagen se escribieron antes en la caché del disco.
+- Si ninguno de los dos métodos funcionó, Glide obtendrá la imagen a partir del origen, en nuestro caso de trata de un url.
+
+## Base de datos
+En este caso se trata de la base de datos que usará nuestro Backend, para esta, dispondremos de una instancia de MySQL 5.7 en Google Cloud Platform. Se ha configurado con 1 CPU y 10 GB de almacenamiento. 
