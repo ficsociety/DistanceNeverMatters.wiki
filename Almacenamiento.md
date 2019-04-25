@@ -16,3 +16,8 @@ En nuestra aplicación haremos caching de tres recursos: mapas, marcadores y la 
 
 ## Base de datos
 En este caso se trata de la base de datos que usará nuestro Backend, para esta, dispondremos de una instancia de MySQL 5.7 en Google Cloud Platform. Se ha configurado con 1 CPU y 10 GB de almacenamiento. 
+
+## Almacenamiento externo 
+El almacenamiento externo se utilizará para el caso en el que se descargue algún marcador para utilizar en las partidas reales. Dentro de la carpeta _Pictures_ se creará otra llamada _Marcadores_ en la que se almacenará los marcadores descargados para poder imprimirlos posteriormente. 
+
+Adicionalmente, para acceder al área de almacenamiento externo es necesario obtener el permiso correspondiente  para acceso de lectura y escritura. 
