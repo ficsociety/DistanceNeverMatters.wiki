@@ -15,7 +15,7 @@ En nuestra aplicación haremos caching de tres recursos: mapas, marcadores y la 
 - Si ninguno de los dos métodos funcionó, Glide obtendrá la imagen a partir del origen, en nuestro caso de trata de un url.
 
 ## Cola en memoria
-Se ha decidido mantener un histórico de tiradas de dados para cada jugador. Dicho histórico servirá para permitir al usuario recordar cuales fueron sus últimas X tiradas. Se implementará mediante una cola en memoria, y el histórico de datos solo estará disponible durante el tiempo de vida de la aplicación, puesto que dichos datos no serán guardados de manera persistente en la aplicación.
+Se ha decidido mantener un histórico de tiradas de dados de los jugadores. Dicho histórico servirá para permitir al usuario recordar cuáles fueron las últimas X tiradas realizadas. Se implementará mediante una cola en memoria, y el histórico de datos solo estará disponible durante el tiempo de vida de la aplicación, puesto que dichos datos no serán guardados de manera persistente en la aplicación.
 
 ## Base de datos
 En este caso se trata de la base de datos que usará nuestro Backend, para esta, dispondremos de una instancia de MySQL 5.7 en Google Cloud Platform. Se ha configurado con 1 CPU y 10 GB de almacenamiento. 
