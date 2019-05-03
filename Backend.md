@@ -112,3 +112,8 @@ La función principal de nuestro backend  es la de permitir la comunicación con
    * URL
    * URL de la preview
    * Identificador
+
+
+### Eliminar partida
+ - **Tipo de petición:** DELETE
+ - **URL:**https://distance-never-matters-backend.appspot.com/game/{código}
