@@ -2,6 +2,7 @@
 Utilizaremos servicios para tareas largas que deseamos que se ejecuten en segundo plano en la aplicación:
 * **Conexión con el backend:** se utiliza para sincronizar las partidas en ejecución entre los distintos jugadores.
 * **Firebase:** utilizado para gestionar el envío de notificaciones alertando a los usuarios cuando se cambie el estado de una partida a la que están unidos. Para ello es necesario un servicio que extienda FirebaseMessagingService para recibir notificaciones.
+* **Actualización automática de las partidas:** las partidas serán actualizadas automáticamente cada diez segundos. Su función principal es refrescar el estado de las partidas, de esta forma el usuario no tiene que actualizar de forma manual para saber si una partida ya comenzó.
 
 # Activities
 En esta sección describiremos las actividades identificadas y las tareas generales que deberán realizar en las diferentes fases de su ciclo de vida. Si alguna fase no se menciona, es porque no se hacen tareas particulares en ella.
