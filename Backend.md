@@ -117,3 +117,11 @@ La función principal de nuestro backend  es la de permitir la comunicación con
 ### Eliminar partida
  - **Tipo de petición:** DELETE
  - **URL:**https://distance-never-matters-backend.appspot.com/game/{código}
+ 
+ 
+### Actualizar partida
+
+ - **Descripción:** Permite modificar el nombre, descripción, estado y eliminar jugadores de una partida. No se permite cambiar el mapa.
+ - **Tipo de petición:** POST
+ - **URL:** https://distance-never-matters-backend.appspot.com/game
+ - **Body** : gameDetailsDto
