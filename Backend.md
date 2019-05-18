@@ -116,7 +116,7 @@ La función principal de nuestro backend  es la de permitir la comunicación con
 
 ### Eliminar partida
  - **Tipo de petición:** DELETE
- - **URL:**https://distance-never-matters-backend.appspot.com/game/{código}
+ - **URL:** https://distance-never-matters-backend.appspot.com/game/{código}
  
  
 ### Actualizar partida
