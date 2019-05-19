@@ -9,6 +9,7 @@ He aquí nuestra lista de funcionalidades que, sin ser parte del núcleo de la a
 * **Escanear objetos reales y generar modelos a partir de ellos que puedan usarse como avatares:** Sabemos que existen algunos estudios al respecto, pero habría que comprobar si es viable aplicarlo en nuestro caso.
 * **Pantalla de gestión:** En principio, para que el máster pueda gestionar la vida de cada jugador y de los NPCs fácilmente. Los jugadores tendrían un acceso restringido a esta información.
 * **Lista de amigos:** Porque es más rápido seleccionar a tus amigos para invitarlos a la partida que tener que pasarles un código por algún otro medio.
+* **Registro de usuario con Facebook o Twitter:** Habilitar el registro de usuarios a través de redes sociales como Twitter o Facebook.
 
 # Puntos débiles
 Mentiríamos si dijéramos que nuestra app no tiene ningún aspecto mejorable. Vamos a mencionar algunos:
