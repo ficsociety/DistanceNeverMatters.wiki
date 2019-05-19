@@ -2,6 +2,7 @@
 Utilizaremos servicios para tareas largas que deseamos que se ejecuten en segundo plano en la aplicación:
 * **Conexión con el backend:** se utiliza para sincronizar las partidas en ejecución entre los distintos jugadores.
 * **Firebase:** utilizado para gestionar el envío de notificaciones alertando a los usuarios cuando se cambie el estado de una partida a la que están unidos. Para ello es necesario un servicio que extienda FirebaseMessagingService para recibir notificaciones.
+* **Actualización automática de las partidas:** las partidas serán actualizadas automáticamente cada diez segundos. Su función principal es refrescar el estado de las partidas, de esta forma el usuario no tiene que actualizar de forma manual para saber si una partida ya comenzó.
 
 # Activities
 En esta sección describiremos las actividades identificadas y las tareas generales que deberán realizar en las diferentes fases de su ciclo de vida. Si alguna fase no se menciona, es porque no se hacen tareas particulares en ella.
@@ -59,3 +60,12 @@ En este diagrama puede verse cómo se puede navegar de una actividad a otra. Las
 * **Detalles de partida:** AsyncTask para cargar los datos de la partida.
 * **Crear partida:** AsyncTask para cargar las previews de los mapas.
 * **Marcadores-Modelos:** AsyncTask para cargar las previews de los marcadores y los modelos de forma progresiva.
+
+## Paso a Fragments
+Tras la primera aproximación con actividades que acabamos de describir, pasamos a organizar la app mediante Fragments, que nos resultarán de gran utilidad a la hora de reutilizar la UI, por ejemplo para adaptar la aplicación a tablets. Modificamos el diagrama de actividades para tener en cuenta los fragmentos:
+
+[[image/diagramas/fragments.png]]
+
+Como puede verse, la mayoría de actividades se han transformado en fragmentos, que funcionarán de la misma forma que estaba pensada cuando todavía eran actividades. Sus actividades contenedoras serán las encargadas de gestionar qué fragmentos se muestran en cada momento y en qué disposición.
+
+Aunque se representa un flujo entre fragmentos, es meramente explicativo para entender cómo se iría de una pantalla a otra en móvil, y no significa que haya comunicación directa entre los fragmentos, ya que siempre se hará a través de su actividad contenedora. Por otro lado, cuando hay un fragmento contenido en otro, es porque se muestran los dos a la vez, y esa es su disposición en la pantalla.
