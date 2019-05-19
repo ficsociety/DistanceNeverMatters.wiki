@@ -9,3 +9,10 @@ He aquí nuestra lista de funcionalidades que, sin ser parte del núcleo de la a
 * **Escanear objetos reales y generar modelos a partir de ellos que puedan usarse como avatares:** Sabemos que existen algunos estudios al respecto, pero habría que comprobar si es viable aplicarlo en nuestro caso.
 * **Pantalla de gestión:** En principio, para que el máster pueda gestionar la vida de cada jugador y de los NPCs fácilmente. Los jugadores tendrían un acceso restringido a esta información.
 * **Lista de amigos:** Porque es más rápido seleccionar a tus amigos para invitarlos a la partida que tener que pasarles un código por algún otro medio.
+
+# Puntos débiles
+Mentiríamos si dijéramos que nuestra app no tiene ningún aspecto mejorable. Vamos a mencionar algunos:
+* **Escasez de modelos:** Aunque en un principio pensábamos incluir más, debido a problemas de tamaño de la app hemos terminado incluyendo pocos. Una posible forma de solucionar esto sería almacenando los modelos en la nube para descargarlos a posteriori.
+* **Frecuencia de sincronización:** Actualmente las posiciones se actualizan cada medio segundo. Esto no es suficiente para un movimiento fluido, pero debido a limitaciones económicas no hemos aumentado dicha frecuencia. También podríamos tratar de solventarlo haciendo el movimiento de una posición a otra desde Unity, en vez de simplemente "teletransportar" los modelos a su nueva posición.
+* **Escala de los modelos y mapas:** Su tamaño es fijo con respecto al tamaño del marcador, cuando podría ser ventajoso dar la opción de ajustar su escala en tiempo de ejecución para tener un tamaño adecuado a la pantalla del dispositivo que se esté usando.
+* **Diseño de interfaz en tablets:** Por limitaciones de tiempo, la interfaz es igual en móviles y tablets, lo que nos deja con una interfaz poco adecuada para estas últimas.
