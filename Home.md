@@ -26,6 +26,6 @@ DNM necesita que el dispositivo tenga una cámara para funcionar. La cámara se 
 DNM es una app desarrollada por el grupo FicSociety, formado por alumnos del Máster Universitario en Ingeniería Informática de la Universidad de A Coruña. Cada uno de nosotros se encarga de cumplir con un rol específico:
 * **Eva Suárez García:** CEO. Principal desarrolladora en Unity+Vuforia para RA.
 * **Ángel Niebla Montero:** CTO. Correcciones y mejoras sobre la aplicación para asegurar la correcta funcionalidad. (Implementación del inicio de sesión con Google y Firebase, implementación del servicio en segundo plano de actualización de partidas, almacenamiento en local de imágenes, cambio de idioma de la aplicación, implementacion del menu lateral, comunicacion con el backend)
-* **Juan Pablo García Parra:** Sensórica y geolocalización. Comunicación y sincronización entre dispositivos.
+* **Juan Pablo García Parra:** Implementación y despliegue de los servidor, backend y servidor de sincronización, en plataforma cloud. Implementación de interfaces en Android (crear partida).
 * **Jose Antonio Rodríguez Fernández:** Social Media y APIs de terceros. Apoyo a otras áreas de implementación, pruebas y UX.
 * **Rodrigo Dopazo Iglesias:** UX.
