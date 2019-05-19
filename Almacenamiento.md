@@ -26,7 +26,7 @@ El almacenamiento externo se utilizará para el caso en el que se descargue alg�
 Adicionalmente, para acceder al área de almacenamiento externo es necesario obtener el permiso correspondiente  para acceso de lectura y escritura. 
 
 ## Shared preferences
-Las preferencias compartidas se usarán en un primer momento para almacenar el idioma de la aplicación y el nombre del usuario. Se espera que en futuras versiones se almacene también la configuración de cada usuario para la aplicación, como por ejemplo en el uso de las notificaciones.
+Las preferencias compartidas se usarán en un primer momento para almacenar el idioma de la aplicación y el nombre del usuario. También se emplearán para almacenar si el usuario a aceptado el acuerdo de usuario de la aplicación. Se espera que en futuras versiones se almacene también la configuración de cada usuario para la aplicación, como por ejemplo en el uso de las notificaciones.
 
 
 ## Global Vars
