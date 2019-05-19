@@ -68,4 +68,6 @@ Tras la primera aproximación con actividades que acabamos de describir, pasamos
 
 Como puede verse, la mayoría de actividades se han transformado en fragmentos, que funcionarán de la misma forma que estaba pensada cuando todavía eran actividades. Sus actividades contenedoras serán las encargadas de gestionar qué fragmentos se muestran en cada momento y en qué disposición.
 
+Podemos ver que ha desaparecido la actividad de editar detalles de partida y que tampoco hay un fragmento en su lugar. Esto es debido a que se ha incluido su funcionalidad en el propio fragmento de detalles.
+
 Aunque se representa un flujo entre fragmentos, es meramente explicativo para entender cómo se iría de una pantalla a otra en móvil, y no significa que haya comunicación directa entre los fragmentos, ya que siempre se hará a través de su actividad contenedora. Por otro lado, cuando hay un fragmento contenido en otro, es porque se muestran los dos a la vez, y esa es su disposición en la pantalla.
