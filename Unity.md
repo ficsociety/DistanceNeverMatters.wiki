@@ -1,4 +1,16 @@
-# Acceso a recursos
+# Comunicación entre Android y Unity
+Para enviar información desde Android a Unity, se utiliza el método UnitySendMessage(gameObject, method, arg), siendo sus tres argumentos strings. Es por ello que se decidió realizar las comunicaciones mediante JSON.
+
+El caso de la comunicación de Unity a Android es similar. Primero debemos obtener una referencia al fragmento contenedor, usando:
+
+`AndroidJavaClass fragmentClass = new AndroidJavaClass("apm.muei.distancenevermatters.fragments.UnityFragment");
+ fragment = fragmentClass.GetStatic<AndroidJavaObject>("instance");`
+
+A continuación podremos llamar a métodos del fragmento usando:
+
+`fragment.Call(<method>, <args>)`
+
+# Acceso a recursos (para trabajo futuro)
 
 En este apartado detallaremos las distintas formas de acceder a los recursos para ser usados en unity:
 
