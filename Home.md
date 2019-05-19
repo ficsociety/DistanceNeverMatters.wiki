@@ -14,7 +14,7 @@ Con DNM podrás:
     * Esto será posible gracias al uso de marcadores.
 * **Configurar una partida:** Si tienes la suerte (o desgracia) de ser el máster, podrás elegir el mapa en el que jugar la partida y qué modelos vas a usar para tus NPCs. El resto de jugadores podrán elegir su avatar.
 * **Tirar dados:** Sí, tirar dados reales te da una satisfacción difícil de reproducir con dados virtuales, pero no queremos que nadie sienta la tentación de falsear los resultados, ¿verdad? Con DNM podrás tirar dados y enviar los resultados al resto de miembros de la partida de forma automática.
-* **Registrarte como usuario:** Será obligatorio registrarse con una cuenta de usuario en la aplicación, sin ella no será posible realizar las funciones mencionadas anteriormente, además se podrá:
+* **Registrarte como usuario:** Será obligatorio registrarse con una cuenta de usuario o con la propia cuenta de Google en la aplicación, ya que sin haberse registrado previamente no será posible realizar las funciones mencionadas anteriormente, además se podrá:
     * _Suspender una partida en curso:_ Todos sabemos que preparar y configurar una partida es tedioso, así que te damos la posibilidad de guardar el estado de la sesión para reanudarlo con comodidad más adelante.
 
 Además, contamos con nuestro propio [almacén de ideas](https://github.com/ficsociety/DistanceNeverMatters/wiki/Extensiones), donde guardamos las funcionalidades que podríamos añadir en un futuro.
