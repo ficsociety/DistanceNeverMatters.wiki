@@ -17,3 +17,5 @@ Mentiríamos si dijéramos que nuestra app no tiene ningún aspecto mejorable. V
 * **Frecuencia de sincronización:** Actualmente las posiciones se actualizan cada medio segundo. Esto no es suficiente para un movimiento fluido, pero debido a limitaciones económicas no hemos aumentado dicha frecuencia. También podríamos tratar de solventarlo haciendo el movimiento de una posición a otra desde Unity, en vez de simplemente "teletransportar" los modelos a su nueva posición.
 * **Escala de los modelos y mapas:** Su tamaño es fijo con respecto al tamaño del marcador, cuando podría ser ventajoso dar la opción de ajustar su escala en tiempo de ejecución para tener un tamaño adecuado a la pantalla del dispositivo que se esté usando.
 * **Diseño de interfaz en tablets:** Por limitaciones de tiempo, la interfaz es igual en móviles y tablets, lo que nos deja con una interfaz poco adecuada para estas últimas.
+* **Bug gráfico:** A veces, al volver a la pantalla de Unity desde la de dados, los fabs se cortan.
+* **Vuforia:** A veces Vuforia no es capaz de iniciarse. Volver a abrir la partida suele solucionar el problema.
