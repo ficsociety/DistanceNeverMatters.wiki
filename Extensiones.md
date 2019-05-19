@@ -1,5 +1,7 @@
 # Almacén de ideas
 He aquí nuestra lista de funcionalidades que, sin ser parte del núcleo de la aplicación, podríamos plantearnos desarrollar en un futuro:
+* **Descubrir el mapa progresivamente:** Porque todos sabemos que tapar perfectamente las partes del mapa que los jugadores no conocen es un reto para el máster, con DNM este podrá controlar qué partes son visibles en cada momento. 
+* **Tirar dados con RA:** Eliges tus dados, aparecen en tu pantalla mediante RA y los lanzas con el dedo o agitando el móvil. Para los que echen de menos ver dados rodando por el tablero. 
 * **Incluir una lista de amigos en la propia aplicación:** Así, en vez de tener que distribuir un código, podrían enviarse notificaciones directas.
 * **Mostrar distintas partes del mapa a distintos jugadores:** Podría resultar de utilidad cuando los jugadores toman caminos distintos.
 * **Escenario 3D:** Hasta ahora el planteamiento supone mostrar un mapa como una imagen, pero ¿no quedaría bien tener un escenario en 3D? Esto podría tener una complejidad considerable, por lo que una primera aproximación podría utilizar algún tipo de "mapa de alturas" para elevar o hundir casillas del tablero en bloque.
