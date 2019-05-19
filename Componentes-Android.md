@@ -52,13 +52,11 @@ En este diagrama puede verse cómo se puede navegar de una actividad a otra. Las
   * Otra posibilidad sería restablecer la UI a su estado original una vez el usuario sale de la actividad tras hacer su tirada. De hacer esto podría ser conveniente añadir un historial de tiradas.
 
 ## Tareas en segundo plano
-* **Log in:** AsyncTask para guardar el token del usuario en nuestra BD una vez autenticado.
 * **Pantalla principal:** Utilizaremos AsyncTask para varias tareas distintas:
   * Recuperar de nuestra BD algunas de las partidas del usuario (10-20) al entrar en la actividad o en una de las tabs por primera vez.
   * Recuperar progresivamente de nuestra BD más partidas del usuario a medida que vaya bajando en la lista.
   * Actualización periódica del estado de las partidas.
-* **Detalles de partida:** AsyncTask para cargar los datos de la partida.
-* **Crear partida:** AsyncTask para cargar las previews de los mapas.
+* **Crear partida:** AsyncTask para cargar las previews de los mapas y crear partida.
 * **Marcadores-Modelos:** AsyncTask para cargar las previews de los marcadores y los modelos de forma progresiva.
 
 ## Paso a Fragments
