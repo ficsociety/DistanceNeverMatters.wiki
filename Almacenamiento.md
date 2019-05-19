@@ -27,3 +27,7 @@ Adicionalmente, para acceder al área de almacenamiento externo es necesario obt
 
 ## Shared preferences
 Las preferencias compartidas se usarán en un primer momento para almacenar el idioma de la aplicación y el nombre del usuario. Se espera que en futuras versiones se almacene también la configuración de cada usuario para la aplicación, como por ejemplo en el uso de las notificaciones.
+
+
+## Global Vars
+Se ha creado una clase Global Vars que se utiliza para el acceso a variables que son necesarias en varias actividades a la vez. Para ello se ha creado un Singleton para que haya una única instancia y se acceda a través de él a los campos requeridos.
